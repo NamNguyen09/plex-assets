@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="200" height="163" role="img" aria-label="plex-studio (obsolete)">
+  <!-- plex-studio-logo.svg for a package that is no longer maintained: grey, the eye switched off, the light off, a stamp -->
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9CA3AF"/>
+      <stop offset="1" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="brandV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CA3AF"/>
+      <stop offset="1" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="module" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6B7280"/>
+      <stop offset="1" stop-color="#4B5563"/>
+    </linearGradient>
+    <linearGradient id="moduleDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4B5563"/>
+      <stop offset="1" stop-color="#374151"/>
+    </linearGradient>
+    <!-- In the wordmark's own coordinates: its strokes include straight lines, which have no bounding box to stretch a gradient over -->
+    <linearGradient id="word" gradientUnits="userSpaceOnUse" x1="0" y1="-51" x2="383" y2="141">
+      <stop offset="0" stop-color="#9CA3AF"/>
+      <stop offset="1" stop-color="#4B5563"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" fill="#18191D"/>
+  <polygon points="320,22 452,98 452,250 320,326 188,250 188,98" fill="#222328"/>
+  <polygon points="320,70 410,122 410,226 320,278 230,226 230,122" fill="none" stroke="#2C2D33" stroke-width="6"/>
+  <!-- Mascot: stacked modules with one eye; cable arms end in a plug (left) and a socket (right) -->
+  <g>
+    <path d="M320 74 V44" stroke="#4B5563" stroke-width="7" stroke-linecap="round"/>
+    <polygon points="320,22 334,30 334,46 320,54 306,46 306,30" fill="url(#brandV)"/>
+
+    <path d="M262 150 C222 150 214 196 232 214" fill="none" stroke="url(#moduleDark)" stroke-width="10" stroke-linecap="round"/>
+    <g transform="rotate(35 233 220)">
+      <path d="M226 230 V242 M240 230 V242" stroke="#9CA3AF" stroke-width="5" stroke-linecap="round"/>
+      <rect x="218" y="210" width="30" height="20" rx="5" fill="url(#brand)"/>
+    </g>
+
+    <path d="M378 150 C418 150 426 196 408 214" fill="none" stroke="url(#moduleDark)" stroke-width="10" stroke-linecap="round"/>
+    <g transform="rotate(-35 407 222)">
+      <rect x="392" y="210" width="30" height="24" rx="6" fill="url(#brand)"/>
+      <circle cx="403" cy="224" r="3" fill="#18191D"/>
+      <circle cx="412" cy="224" r="3" fill="#18191D"/>
+    </g>
+
+    <rect x="255" y="72" width="130" height="96" rx="26" fill="url(#brand)"/>
+    <circle cx="320" cy="120" r="33" fill="#18191D"/>
+    <path d="M304 122 H336" fill="none" stroke="#9CA3AF" stroke-width="6" stroke-linecap="round"/>
+
+    <rect x="265" y="174" width="110" height="30" rx="9" fill="url(#module)"/>
+    <rect x="281" y="183" width="22" height="5" rx="2.5" fill="#18191D" opacity=".45"/>
+    <rect x="281" y="191" width="14" height="5" rx="2.5" fill="#18191D" opacity=".45"/>
+    <circle cx="352" cy="189" r="5" fill="#2C2D33"/>
+
+    <rect x="276" y="210" width="88" height="26" rx="8" fill="url(#moduleDark)"/>
+    <rect x="292" y="220" width="56" height="5" rx="2.5" fill="#18191D" opacity=".45"/>
+
+    <rect x="288" y="242" width="22" height="16" rx="6" fill="url(#module)"/>
+    <rect x="330" y="242" width="22" height="16" rx="6" fill="url(#module)"/>
+  </g>
+  <!-- plex: a rounded lowercase monoline wordmark, drawn as strokes (no font needed) -->
+  <g transform="translate(138 332) scale(0.95)" fill="none" stroke="url(#word)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 11 V130"/>
+    <circle cx="51" cy="51" r="40"/>
+    <path d="M126 -40 V66 A25 25 0 0 0 151 91"/>
+    <path d="M186 51 H266 A40 40 0 1 0 254.3 79.3"/>
+    <path d="M300 11 L372 91 M372 11 L300 91"/>
+  </g>
+  <text x="329" y="496" text-anchor="middle" fill="#9CA3AF"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="600" letter-spacing="18">studio</text>
+  <!-- The stamp -->
+  <g transform="rotate(-12 320 200)">
+    <rect x="140" y="160" width="360" height="78" rx="10" fill="#18191D" fill-opacity=".85" stroke="#EF4444" stroke-width="7"/>
+    <text x="320" y="216" text-anchor="middle" fill="#EF4444"
+          font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="10">OBSOLETE</text>
+  </g>
+</svg>
